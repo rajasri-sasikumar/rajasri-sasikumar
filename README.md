@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Rajasri 👋
 
-<!--
-**rajasri-sasikumar/rajasri-sasikumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer from India focused on backend engineering, scalable web applications, and system design.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Django
+- Django REST Framework
+- React.js
+- Next.js
+- PostgreSQL
+- Docker
+- Linux
+- REST APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- System Design
+- AWS
+- Advanced Backend Engineering
+- Scalable Architectures
+
+## Interests
+- Backend Development
+- System Architecture
+- Production Systems
+- Engineering Documentation
+
+## Connect With Me
+LinkedIn: https://www.linkedin.com/in/rajasri-sasikumar-5187a7225
